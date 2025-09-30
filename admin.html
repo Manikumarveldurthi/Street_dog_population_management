@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Street Dog Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🐕 StreetDog Care</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="report.html" class="nav-link">Report</a></li>
+                <li class="nav-item"><a href="adopt.html" class="nav-link">Adopt</a></li>
+                <li class="nav-item"><a href="donate.html" class="nav-link">Donate</a></li>
+                <li class="nav-item"><a href="admin.html" class="nav-link active">Dashboard</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <section class="dashboard-section">
+                <h1>Admin Dashboard</h1>
+                <p class="section-description">Manage reported stray dogs and track rescue operations.</p>
+                
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <h3 id="totalReports">0</h3>
+                        <p>Total Reports</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="pendingReports">0</h3>
+                        <p>Pending Cases</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="resolvedReports">0</h3>
+                        <p>Resolved Cases</p>
+                    </div>
+                </div>
+                
+                <div class="dashboard-controls">
+                    <button id="clearAllBtn" class="btn btn-danger">Clear All Reports</button>
+                    <button id="refreshBtn" class="btn btn-secondary">Refresh Data</button>
+                </div>
+                
+                <div class="reports-table-container">
+                    <table id="reportsTable" class="reports-table">
+                        <thead>
+                            <tr>
+                                <th>Report ID</th>
+                                <th>Location</th>
+                                <th>Condition</th>
+                                <th>Reporter</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reportsTableBody">
+                            <!-- Reports will be dynamically loaded here -->
+                        </tbody>
+                    </table>
+                    <div id="noReports" class="no-reports" style="display: none;">
+                        <p>No reports found. <a href="report.html">Submit the first report</a></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Street Dog Management Prototype. Created with ❤️ for our furry friends.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
